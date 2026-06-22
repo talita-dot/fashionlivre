@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contato | Fashion Livre</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="contato.css">
+
+</head>
+
+<body>
+
+<div class="bg1"></div>
+<div class="bg2"></div>
+
+<header>
+    <div class="logo">
+        <img src="imagens/logo3.png" alt="Fashion Livre">
+        <h2>Fashion <span>Livre</span></h2>
+    </div>
+
+    <button class="mobile-back-btn" id="mobileBackBtn" type="button" aria-label="Voltar">
+        <i class="fa-solid fa-arrow-left"></i>
+        <span>Voltar</span>
+    </button>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#products">Produtos</a>
+        <a href="contato.html">Contato</a>
+    </nav>
+</header>
+
+<main class="contact-container">
+
+    <div class="contact-form fade">
+
+        <h2>Envie sua mensagem</h2>
+        <p>Responderemos em breve com uma proposta personalizada.</p>
+
+        <form id="contactForm">
+
+            <p class="form-hint">Ao enviar, sua mensagem será encaminhada diretamente para nosso atendimento via WhatsApp.</p>
+
+            <div class="input-box">
+                <input type="text" id="name" name="name" required>
+                <label for="name">Seu nome</label>
+            </div>
+
+            <div class="input-box">
+                <input type="email" id="email" name="email" required>
+                <label for="email">Seu email</label>
+            </div>
+
+            <div class="input-box">
+                <input type="text" id="subject" name="subject" required>
+                <label for="subject">Assunto</label>
+            </div>
+
+            <div class="input-box textarea">
+                <textarea id="message" name="message" required></textarea>
+                <label for="message">Sua mensagem</label>
+            </div>
+
+            <button type="submit">Enviar mensagem</button>
+
+        </form>
+
+    </div>
+
+    <div class="contact-info fade">
+        <div class="info-card email-card">
+            <div class="icon">
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div>
+                <h3>Envie por email</h3>
+                <a href="mailto:contato@fashionlivre.com">contato@fashionlivre.com</a>
+            </div>
+        </div>
+    </div>
+
+</main>
+
+<script src="contato.js"></script>
+
+</body>
+</html>
